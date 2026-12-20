@@ -1,15 +1,15 @@
 # Yeongseop Lee
 
-I’m a master’s student at Dongguk University studying AI security and conversational privacy.<br>
-My research interests include AI systems security, computer security, and conversational privacy.<br>
-In particular, I study how personal information accumulates across multi-turn conversations and how to detect re-identification risk
+I’m a master’s student in the PLASS Lab at Dongguk University.
 
-[PLASS Lab](https://sites.google.com/dgu.ac.kr/plass/english) · [Google Scholar](https://scholar.google.com/citations?user=5_6oTSQAAAAJ) · [Email](mailto:blacksea9697@gmail.com)
+My research focuses on AI security and conversational privacy. I study how personal details shared across multiple turns can lead to re-identification.
+
+[Website](https://sites.google.com/view/yeongseop-lee) · [PLASS Lab](https://sites.google.com/dgu.ac.kr/plass/english) · [Google Scholar](https://scholar.google.com/citations?user=5_6oTSQAAAAJ) · [Email](mailto:blacksea9697@gmail.com)
 
 ## Selected projects
 
 - [**Sharded Egress Detector**](https://github.com/blacksea9697/sharded-egress-detector) · Detects secrets split across an LLM agent’s HTTP requests.
-- [**First-Crossing Measurement**](https://github.com/blacksea9697/first-crossing-measurement) · Finds the first clue that makes identification possible or certain.
+- [**First-Crossing Measurement**](https://github.com/blacksea9697/first-crossing-measurement) · Tracks when re-identification risk first arises under some or all valid interpretations of the clues.
 - [**Dialogue Re-identification Risk**](https://github.com/blacksea9697/dialogue-reidentification-risk) · Scores risk as a speaker shares more personal details.
 - [**Risk Score Calibration**](https://github.com/blacksea9697/risk-score-calibration) · Compares alert timing and false alarms across four scoring methods.
 

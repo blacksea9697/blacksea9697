@@ -3,7 +3,7 @@
 I’m a master’s student at Dongguk University studying AI security and conversational privacy.<br>
 I build Python tools to detect data leaks that span multiple messages or API calls.
 
-[PLASS Lab](https://sites.google.com/dgu.ac.kr/plass/english) · [Google Scholar](https://scholar.google.com/scholar?hl=ko&as_sdt=0%2C5&q=author%3A%22Yeongseop+Lee%22+author%3A%22Yunsik+Son%22&btnG=) · [Email](mailto:blacksea9697@gmail.com)
+[PLASS Lab](https://sites.google.com/dgu.ac.kr/plass/english) · [Google Scholar](https://scholar.google.com/citations?user=5_6oTSQAAAAJ) · [Email](mailto:blacksea9697@gmail.com)
 
 ## Selected projects
 

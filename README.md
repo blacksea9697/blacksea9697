@@ -1,7 +1,8 @@
 # Yeongseop Lee
 
 I’m a master’s student at Dongguk University studying AI security and conversational privacy.<br>
-I build Python tools to detect data leaks that span multiple messages or API calls.
+My research interests include AI systems security, computer security, and conversational privacy.<br>
+In particular, I study how personal information accumulates across multi-turn conversations and how to detect re-identification risk
 
 [PLASS Lab](https://sites.google.com/dgu.ac.kr/plass/english) · [Google Scholar](https://scholar.google.com/citations?user=5_6oTSQAAAAJ) · [Email](mailto:blacksea9697@gmail.com)
 

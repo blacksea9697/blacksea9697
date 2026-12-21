@@ -35,3 +35,10 @@ When a clue could describe several people, we distinguish when some interpretati
 [**Early Detection of Re-Identification Risk in Multi-Turn Dialogues via Entity-Aware Evidence Accumulation**](https://doi.org/10.3390/app16083680)<br>
 *Applied Sciences* · 2026 · First author · [DOI](https://doi.org/10.3390/app16083680) · [Code](https://github.com/blacksea9697/dialogue-reidentification-risk)<br>
 We group personal details by the person they describe and track how each person’s re-identification risk changes as the conversation unfolds.
+
+## Selected project contributions
+
+- **[Sharded Egress Detector](https://github.com/blacksea9697/sharded-egress-detector)** — Built a tool that detects when an LLM agent leaks a secret across multiple HTTP requests.
+- **CARE Knowledge Platform** — Integrated AI models from three research labs into a smart mirror for older adults.
+- **Local LLMs & RAG** — Built a local RAG system on NVIDIA DGX Spark and designed a 15-week course on AI agents.
+- **Software Security Education** — Adapted SEED Labs for a secure coding course and wrote web security exercises on SQL injection and XSS.

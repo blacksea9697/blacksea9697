@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="34" viewBox="0 0 120 34" role="img" aria-label="Google Scholar">
+  <rect x=".5" y=".5" width="119" height="33" rx="7" fill="#0b1825" stroke="#263f53"/>
+  <g transform="translate(18 7) scale(.83333)" fill="none" stroke="#5cd6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/>
+  </g>
+  <text x="46" y="22" fill="#f0f7ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="14">Scholar</text>
+</svg>

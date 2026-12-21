@@ -42,3 +42,12 @@ We group personal details by the person they describe and track how each person�
 - **Research Knowledge Platform** — Developed a knowledge platform and middleware to integrate AI models from multiple research labs.
 - **LLM & AI Agent Development** — Built local LLM environments, RAG systems, and AI agent applications.
 - **Software Security Education** — Developed course materials and hands-on labs for secure coding and web application security.
+
+## Selected Repositories
+
+<p align="center">
+  <a href="https://github.com/blacksea9697/sharded-egress-detector"><img src="./assets/repo-sharded-egress-detector.svg" width="408" alt="sharded-egress-detector — Detection of data leaks across multiple HTTP requests from LLM agents. Python."></a>
+  <a href="https://github.com/blacksea9697/first-crossing-measurement"><img src="./assets/repo-first-crossing-measurement.svg" width="408" alt="first-crossing-measurement — Measuring the onset of re-identification risk under uncertain subject linkage. Python."></a>
+  <a href="https://github.com/blacksea9697/dialogue-reidentification-risk"><img src="./assets/repo-dialogue-reidentification-risk.svg" width="408" alt="dialogue-reidentification-risk — IPP-based re-identification risk assessment in multi-turn dialogues. Python."></a>
+  <a href="https://github.com/blacksea9697/risk-score-calibration"><img src="./assets/repo-risk-score-calibration.svg" width="408" alt="risk-score-calibration — Calibration of re-identification risk scores for early detection in dialogue. Python."></a>
+</p>

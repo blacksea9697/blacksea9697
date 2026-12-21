@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="./assets/snow-leopard.jpg" width="100%" alt="Yeongseop Lee (blacksea) — a snow leopard with ice-blue eyes">
+  <img src="./assets/snow-leopard-eyes.jpg" width="100%" alt="A snow leopard’s blue eyes">
 </p>
+
+<h1 align="center">Yeongseop Lee</h1>
 
 <div align="center">
 

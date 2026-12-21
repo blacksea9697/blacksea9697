@@ -8,7 +8,7 @@
 
 **M.S. student** · [PLASS Lab](https://sites.google.com/dgu.ac.kr/plass/english) · Dongguk University
 
-`AI Security` `Dialogue Privacy` `LLM Agents`
+`AI Security` `Conversational Privacy` `Re-identification Risk` `LLM Agent Security`
 
 </div>
 
@@ -21,9 +21,10 @@
 
 ## Research interests
 
-- **Conversational privacy** — How do details shared across messages add up to reveal who is speaking? [Example](https://github.com/blacksea9697/dialogue-reidentification-risk/blob/main/demo.py)
-- **Privacy alerts** — How early can we warn a speaker without raising too many false alarms? [Compare four methods](https://github.com/blacksea9697/risk-score-calibration)
-- **LLM agent security** — Can we detect a secret split across several outgoing requests? [Benchmark](https://github.com/blacksea9697/sharded-egress-detector/blob/main/results/benchmark_summary.md)
+- **Conversational Privacy** — Tracking cumulative disclosure of personal information across multi-turn dialogues. [Example](https://github.com/blacksea9697/dialogue-reidentification-risk/blob/main/demo.py)
+- **Re-identification Risk Assessment** — Modeling identification risk through quasi-identifier aggregation and uncertain entity linkage. [Compare four methods](https://github.com/blacksea9697/risk-score-calibration)
+- **LLM Agent Security** — Detecting sensitive information leakage across multiple agent actions and network requests. [Benchmark](https://github.com/blacksea9697/sharded-egress-detector/blob/main/results/benchmark_summary.md)
+- **Data Loss Prevention** — Investigating cumulative exposure of confidential assets in generative AI environments.
 
 ## Selected publications
 

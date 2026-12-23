@@ -19,22 +19,33 @@
   <a href="mailto:blacksea9697@gmail.com"><img src="./assets/email.svg" alt="Email" width="120" height="34"></a>
 </p>
 
-## Research interests
+## Research Interests
 
-- **Conversational Privacy** — Tracking cumulative disclosure of personal information across multi-turn dialogues. [Example](https://github.com/blacksea9697/dialogue-reidentification-risk/blob/main/demo.py)
-- **Re-identification Risk Assessment** — Modeling identification risk through quasi-identifier aggregation and uncertain entity linkage. [Compare four methods](https://github.com/blacksea9697/risk-score-calibration)
-- **LLM Agent Security** — Detecting sensitive information leakage across multiple agent actions and network requests. [Benchmark](https://github.com/blacksea9697/sharded-egress-detector/blob/main/results/benchmark_summary.md)
-- **Data Loss Prevention** — Investigating cumulative exposure of confidential assets in generative AI environments.
+My research interests include AI security, conversational privacy, and re-identification risk assessment.
 
-## Selected publications
+I study how personal information accumulates across multi-turn conversations and how combinations of seemingly innocuous details can reveal an individual’s identity.
+
+- **Conversational Privacy** — Cumulative disclosure of personal information in multi-turn dialogues.
+- **Re-identification Risk Assessment** — Quasi-identifier aggregation and uncertain subject linkage.
+- **LLM Agent Security** — Sensitive information leakage across agent actions and network requests.
+- **Data Loss Prevention** — Protection of confidential information in generative AI systems.
+
+## Selected Publications
 
 **PaCIR: Possible and Certain Candidate-Based Identification Risk under Uncertain Subject Linkage**<br>
-*Mathematics* · Accepted for publication · First author · [Code](https://github.com/blacksea9697/first-crossing-measurement)<br>
-When a clue could describe several people, we distinguish when some interpretations indicate a risk from when all of them do.
+**Yeongseop Lee**\*, ChanSung Jung\*, Yunsik Son<br>
+*Mathematics* · Accepted · **JCR Q1** · [Code](https://github.com/PLASS-Lab/PaCIR)<br>
+\* Equal contribution
 
 [**Early Detection of Re-Identification Risk in Multi-Turn Dialogues via Entity-Aware Evidence Accumulation**](https://doi.org/10.3390/app16083680)<br>
-*Applied Sciences* · 2026 · First author · [DOI](https://doi.org/10.3390/app16083680) · [Code](https://github.com/blacksea9697/dialogue-reidentification-risk)<br>
-We group personal details by the person they describe and track how each person’s re-identification risk changes as the conversation unfolds.
+**Yeongseop Lee**, Seungun Park, Yunsik Son<br>
+*Applied Sciences, 16(8), 3680* · 2026 · **JCR Q2** · [Code](https://github.com/blacksea9697/dialogue-reidentification-risk)
+
+[**Semantic-Guided Spatial and Temporal Fusion Framework for Enhancing Monocular Video Depth Estimation**](https://doi.org/10.3390/app16010212)<br>
+Hyunsu Kim, **Yeongseop Lee** (second author), Hyunseong Ko, Junho Jeong, Yunsik Son<br>
+*Applied Sciences, 16(1), 212* · 2026 · **JCR Q2**
+
+<sub>2026 JCR (2025 data) · Q1 in Mathematics · Q2 in Engineering, Multidisciplinary</sub>
 
 ## Selected Project Contributions
 

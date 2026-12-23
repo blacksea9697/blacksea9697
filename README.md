@@ -8,7 +8,7 @@
 
 **M.S. student** · [PLASS Lab](https://sites.google.com/dgu.ac.kr/plass/english) · Dongguk University
 
-`AI Security` `Conversational Privacy` `Re-identification Risk` `LLM Agent Security`
+`AI Security` `Conversational Privacy` `Re‑identification Risk` `LLM Agent Security`
 
 </div>
 
@@ -21,14 +21,7 @@
 
 ## Research Interests
 
-My research interests include AI security, conversational privacy, and re-identification risk assessment.
-
-I study how personal information accumulates across multi-turn conversations and how combinations of seemingly innocuous details can reveal an individual’s identity.
-
-- **Conversational Privacy** — Cumulative disclosure of personal information in multi-turn dialogues.
-- **Re-identification Risk Assessment** — Quasi-identifier aggregation and uncertain subject linkage.
-- **LLM Agent Security** — Sensitive information leakage across agent actions and network requests.
-- **Data Loss Prevention** — Protection of confidential information in generative AI systems.
+I study how personal information accumulates across multi-turn conversations and how combinations of seemingly innocuous details can reveal an individual’s identity. I also investigate how LLM agents can expose sensitive information across multiple actions.
 
 ## Selected Publications
 
@@ -39,7 +32,7 @@ I study how personal information accumulates across multi-turn conversations and
 
 [**Early Detection of Re-Identification Risk in Multi-Turn Dialogues via Entity-Aware Evidence Accumulation**](https://doi.org/10.3390/app16083680)<br>
 **Yeongseop Lee**, Seungun Park, Yunsik Son<br>
-*Applied Sciences, 16(8), 3680* · 2026 · **JCR Q2** · [Code](https://github.com/blacksea9697/dialogue-reidentification-risk)
+*Applied Sciences, 16(8), 3680* · 2026 · **JCR Q2** · [IPP Implementation](https://github.com/blacksea9697/dialogue-reidentification-risk)
 
 [**Semantic-Guided Spatial and Temporal Fusion Framework for Enhancing Monocular Video Depth Estimation**](https://doi.org/10.3390/app16010212)<br>
 Hyunsu Kim, **Yeongseop Lee** (second author), Hyunseong Ko, Junho Jeong, Yunsik Son<br>
@@ -50,7 +43,7 @@ Hyunsu Kim, **Yeongseop Lee** (second author), Hyunseong Ko, Junho Jeong, Yunsik
 ## Selected Project Contributions
 
 - **AI Security & Privacy** — Developed tools for privacy risk assessment and data leakage detection in AI systems.
-- **Research Knowledge Platform** — Developed a knowledge platform and middleware to integrate AI models from multiple research labs.
+- **CARE Knowledge Platform** — Integrated AI models from three research labs into a shared platform for older adults.
 - **LLM & AI Agent Development** — Built local LLM environments, RAG systems, and AI agent applications.
 - **Software Security Education** — Developed course materials and hands-on labs for secure coding and web application security.
 

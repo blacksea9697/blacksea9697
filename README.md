@@ -25,9 +25,9 @@ I study how personal information accumulates across multi-turn conversations and
 
 ## Selected Publications
 
-**PaCIR: Possible and Certain Candidate-Based Identification Risk under Uncertain Subject Linkage**<br>
+[**PaCIR: Possible and Certain Candidate-Based Identification Risk Under Uncertain Subject Linkage**](https://www.mdpi.com/2227-7390/15/1/78)<br>
 **Yeongseop Lee**\*, ChanSung Jung\*, Yunsik Son<br>
-*Mathematics* · Accepted · **JCR Q1** · [Code](https://github.com/PLASS-Lab/PaCIR)<br>
+*Mathematics, 15(1), 78* · 2027 · **JCR Q1** · [Code](https://github.com/PLASS-Lab/PaCIR)<br>
 \* Equal contribution
 
 [**Early Detection of Re-Identification Risk in Multi-Turn Dialogues via Entity-Aware Evidence Accumulation**](https://doi.org/10.3390/app16083680)<br>

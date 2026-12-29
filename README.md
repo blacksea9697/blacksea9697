@@ -51,7 +51,7 @@ Hyunsu Kim, **Yeongseop Lee** (second author), Hyunseong Ko, Junho Jeong, Yunsik
 
 <p align="center">
   <a href="https://github.com/blacksea9697/sharded-egress-detector"><img src="./assets/repo-sharded-egress-detector.svg" width="408" alt="sharded-egress-detector — Detection of data leaks across multiple HTTP requests from LLM agents. Python."></a>
-  <a href="https://github.com/blacksea9697/first-crossing-measurement"><img src="./assets/repo-first-crossing-measurement.svg" width="408" alt="first-crossing-measurement — Measuring the onset of re-identification risk under uncertain subject linkage. Python."></a>
+  <a href="https://github.com/PLASS-Lab/PaCIR"><img src="./assets/repo-pacir.svg" width="408" alt="PLASS-Lab/PaCIR — Assessing re-identification risk under uncertain subject linkage with SAT and bipartite matching. Python."></a>
   <a href="https://github.com/blacksea9697/dialogue-reidentification-risk"><img src="./assets/repo-dialogue-reidentification-risk.svg" width="408" alt="dialogue-reidentification-risk — IPP-based re-identification risk assessment in multi-turn dialogues. Python."></a>
   <a href="https://github.com/blacksea9697/risk-score-calibration"><img src="./assets/repo-risk-score-calibration.svg" width="408" alt="risk-score-calibration — Calibration of re-identification risk scores for early detection in dialogue. Python."></a>
 </p>

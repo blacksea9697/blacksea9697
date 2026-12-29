@@ -49,17 +49,22 @@ Hyunsu Kim, **Yeongseop Lee** (second author), Hyunseong Ko, Junho Jeong, Yunsik
 
 ## Selected Repositories
 
-### [PaCIR](https://github.com/PLASS-Lab/PaCIR) · PLASS Lab
+### Research Projects
 
-PaCIR assesses re-identification risk when it’s unclear which clues describe the same person. It uses SAT to find valid groupings of clues and bipartite matching to check which candidates fit each group in a one-to-one assignment.
+[**PaCIR**](https://github.com/PLASS-Lab/PaCIR) · PLASS Lab
+
+Re-identification risk assessment under uncertain subject linkage using SAT and bipartite matching.
 
 [Paper](https://www.mdpi.com/2227-7390/15/1/78) · [Code and data](https://github.com/PLASS-Lab/PaCIR/tree/d47ff8e1ffdbba58e4028592ef928f9ed672e83e)
 
-### Personal projects
-
 <p align="center">
-  <a href="https://github.com/blacksea9697/sharded-egress-detector"><img src="./assets/repo-sharded-egress-detector.svg" width="408" alt="sharded-egress-detector — Detection of data leaks across multiple HTTP requests from LLM agents. Python."></a>
-  <a href="https://github.com/blacksea9697/first-crossing-measurement"><img src="./assets/repo-first-crossing-measurement.svg" width="408" alt="first-crossing-measurement — Using dynamic programming to find when identification first becomes possible or certain. Python."></a>
   <a href="https://github.com/blacksea9697/dialogue-reidentification-risk"><img src="./assets/repo-dialogue-reidentification-risk.svg" width="408" alt="dialogue-reidentification-risk — IPP-based re-identification risk assessment in multi-turn dialogues. Python."></a>
   <a href="https://github.com/blacksea9697/risk-score-calibration"><img src="./assets/repo-risk-score-calibration.svg" width="408" alt="risk-score-calibration — Calibration of re-identification risk scores for early detection in dialogue. Python."></a>
+</p>
+
+### Algorithm Implementations
+
+<p align="center">
+  <a href="https://github.com/blacksea9697/first-crossing-measurement"><img src="./assets/repo-first-crossing-measurement.svg" width="408" alt="first-crossing-measurement — Tracking when a specific conversation is at risk using dynamic programming and state compression. Python."></a>
+  <a href="https://github.com/blacksea9697/sharded-egress-detector"><img src="./assets/repo-sharded-egress-detector.svg" width="408" alt="sharded-egress-detector — Detection of data leaks across multiple HTTP requests from LLM agents. Python."></a>
 </p>

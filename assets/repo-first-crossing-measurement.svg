@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="408" height="140" viewBox="0 0 408 140" role="img" aria-labelledby="name desc">
   <title id="name">first-crossing-measurement</title>
-  <desc id="desc">Tracking when a specific conversation is at risk using dynamic programming and state compression. Python.</desc>
+  <desc id="desc">Tracking when a chat is at risk of re-identification and when its speaker can be uniquely identified. Python.</desc>
   <style>
     @media (prefers-color-scheme: dark) {
       .surface { fill: #0d1117 }
@@ -20,8 +20,8 @@
     <rect class="border" x="334.5" y="19.5" width="52" height="20" rx="10" fill="none" stroke="#d1d9e0"/>
     <text class="secondary" x="360.5" y="33.5" font-size="12" font-weight="600" text-anchor="middle" fill="#59636e">Public</text>
     <g class="secondary" font-size="13.5" fill="#59636e">
-      <text x="21" y="61">Tracking when a specific conversation is at risk</text>
-      <text x="21" y="81">using dynamic programming and state compression.</text>
+      <text x="21" y="61">Tracking when a chat is at risk of re-identification</text>
+      <text x="21" y="81">and when its speaker can be uniquely identified.</text>
     </g>
     <circle cx="27" cy="110" r="6" fill="#3572a5"/>
     <text class="language" x="39" y="115" font-size="14" fill="#1f2328">Python</text>

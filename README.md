@@ -65,6 +65,6 @@ Re-identification risk assessment under uncertain subject linkage using SAT and 
 ### Algorithm Implementations
 
 <p align="center">
-  <a href="https://github.com/blacksea9697/first-crossing-measurement"><img src="./assets/repo-first-crossing-measurement.svg" width="408" alt="first-crossing-measurement — Tracking when a specific conversation is at risk using dynamic programming and state compression. Python."></a>
+  <a href="https://github.com/blacksea9697/first-crossing-measurement"><img src="./assets/repo-first-crossing-measurement.svg" width="408" alt="first-crossing-measurement — Tracking when a chat is at risk of re-identification and when its speaker can be uniquely identified. Python."></a>
   <a href="https://github.com/blacksea9697/sharded-egress-detector"><img src="./assets/repo-sharded-egress-detector.svg" width="408" alt="sharded-egress-detector — Detection of data leaks across multiple HTTP requests from LLM agents. Python."></a>
 </p>
